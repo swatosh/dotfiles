@@ -4,6 +4,12 @@ These are just configuration, the software has to be installed on it's own!
 Package managers are your friend (except for `tmuxinator`! Just install it as a
 gem to prevent nasty path behavior!!)
 
+Useful packages
+* zsh (when not on MacOS)
+* stow
+* fzf
+* ruby
+
 Clone this repo including submodules! `git clone --recurse-submodules <url>` and run
 
 ```terminal
