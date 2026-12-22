@@ -8,7 +8,15 @@ Useful packages
 * zsh (when not on MacOS)
 * stow
 * fzf
-* ruby
+* rbenv
+* neovim
+* direnv
+* rg
+And how to install them on Fedora
+```sudo dnf install zsh stow fzf rbenv neovim direnv rg```
+
+Make zsh _the_ shell
+```chsh -s $(which zsh)```
 
 Clone this repo including submodules! `git clone --recurse-submodules <url>` and run
 
